@@ -1,9 +1,9 @@
-## Interface: 120107, 120105, 120100
+## Interface: 120200, 120107, 120105, 120100
 ## Title: SmartLFG
 ## Author: Akis Idrizi
 ## IconTexture: Interface\Addons\SmartLFG\media\icon
 ## Notes: Auto-accept Group Finder role check and double-click to sign-up.
-## Version: 2.3.2
+## Version: 2.3.3
 ## X-Curse-Project-ID: 1494840
 ## X-Wago-ID: RNLkrYGo
 ## OptionalDeps: EllesmereUI
